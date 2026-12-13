@@ -1,0 +1,6 @@
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+gensim==4.4.0
